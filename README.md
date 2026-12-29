@@ -12,14 +12,16 @@ A complete top-down curling match in one static HTML file: you throw the red
 stones against an AI house skip throwing yellow, over **4 ends, 8 stones each
 per end**, alternating deliveries. No network requests, no libraries, no
 assets — every pixel is canvas-drawn and every sound is synthesised with
-WebAudio.
+WebAudio. Sound is on by default once you first interact; press `M` anytime
+to mute.
 
 ## Play
 
 Open `game/index.html` in a desktop browser. That's it — it runs offline.
 
 - **Aim** with the mouse (the dotted line previews the stone's path, curl
-  included), fine-tune with `←` / `→`.
+  included), fine-tune with `←` / `→`. Aim slightly wide of the button:
+  the bend does the last part of the journey for you.
 - **Weight** (power) with `↑` / `↓` or the mouse wheel — the meter labels
   guard / draw / firm / takeout weight, with a tick at draw weight.
 - **Curl** with `A` / `D`: in-turn and out-turn bend the stone sideways, more
@@ -28,7 +30,23 @@ Open `game/index.html` in a desktop browser. That's it — it runs offline.
 - **Sweep** by holding the mouse button or `Space` while your stone slides:
   the broom comes down, a brush trail streaks the ice behind it, friction
   drops and the line straightens — carry a draw deeper or hold it off a guard.
+  Sweep early for distance, sweep late to fight the curl.
 - `M` toggles sound (stone rumble, collision clacks, scoring chime).
+
+## Strategy hints
+
+- **Without the hammer, steal or blank.** A centre guard plus a stone buried
+  behind it forces the skip into a hard takeout; even a blank end denies the
+  hammer team a deuce.
+- **With the hammer, be patient.** Blank the end on purpose if the house
+  turns against you — keeping last stone is worth more than a forced one.
+- **Guards are currency.** Spend an early stone in front of the house, then
+  draw behind it; the skip must choose between peeling the guard and chasing
+  your counting stone.
+- **Weight beats line.** A stone a touch heavy can still raise or freeze;
+  a stone light of the hog line is simply removed. When in doubt, err firm.
+- **Watch the counting ring.** The dashed ring marks the stone currently
+  counting — every shot should either beat it, protect it, or remove it.
 
 ## Rules implemented
 
@@ -50,7 +68,9 @@ Open `game/index.html` in a desktop browser. That's it — it runs offline.
 - After 4 ends the match is decided; one click starts a fresh match.
 
 Tip: with the hammer, blanking an end on purpose keeps last stone — sometimes
-the smartest shot is the one that scores nothing.
+the smartest shot is the one that scores nothing. In the final end, though,
+there is no next end to save it for: spend the hammer, chase the deuce, and
+never leave your last stone light.
 
 ## Layout
 
